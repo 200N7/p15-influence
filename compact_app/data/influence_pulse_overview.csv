@@ -1,0 +1,34 @@
+Influence Pulse Export
+Module,Overview
+Algorithm,Graph Analysis
+Scenario,Normal Network
+
+User,Outgoing,Incoming,Influence Score,Promotion Cost
+Alice,2,1,1.37,3
+Bob,2,1,1.22,2
+Carol,2,2,0.93,4
+David,2,4,1.18,3
+Emma,2,2,1.30,5
+Frank,2,1,1.12,2
+Grace,2,3,1.25,4
+Henry,2,2,1.63,3
+Iris,1,1,0.70,2
+
+From,To,Probability
+Alice,Bob,0.82
+Alice,Carol,0.55
+Bob,Carol,0.72
+Bob,Emma,0.50
+Carol,Alice,0.65
+Carol,David,0.28
+David,Emma,0.80
+David,Grace,0.38
+Emma,David,0.70
+Emma,Frank,0.60
+Frank,David,0.68
+Frank,Henry,0.44
+Grace,Henry,0.90
+Grace,David,0.35
+Henry,Grace,0.75
+Henry,Iris,0.88
+Iris,Grace,0.70
